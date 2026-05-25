@@ -1,0 +1,12 @@
+.claude/hooks/auto-commit.sh
+.claude/hooks/block-destructive.sh
+.claude/hooks/check-claims.sh
+.claude/hooks/check-prior-context.sh
+.claude/hooks/check-tool-search.sh
+.claude/hooks/log-tool-use.sh
+.claude/hooks/no-homework.sh
+.claude/hooks/session-end-push-check.sh
+.claude/hooks/session-start.sh
+.claude/hooks/session-wrap.sh
+.claude/hooks/uncommitted-check.sh
+.claude/hooks/verify-claims.sh
